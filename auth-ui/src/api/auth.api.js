@@ -11,3 +11,10 @@ export const loginApi = (data) => {
     }, 1500);
   });
 };
+export const registerApi = (data) => {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve({ message: "Đăng ký thành công" });
+    }, 1500);
+  });
+}
